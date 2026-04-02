@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutinas de Entrenamiento | OscarTrainer</title>
+    <style>
+        :root {
+            --primary: #ff6600; /* Color naranja deportivo */
+            --dark: #121212;
+            --light: #ffffff;
+            --gray: #1f1f1f;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+            background: linear-gradient(to bottom, #1a1a1a, var(--dark));
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: var(--gray);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        h1 { color: var(--primary); margin: 0; }
+        h2 { margin-top: 0; color: var(--primary); }
+        
+        ul { list-style: none; padding: 0; }
+        li { margin: 10px 0; padding-left: 20px; position: relative; }
+        li::before { content: "🏀"; position: absolute; left: 0; }
+
+        .btn-back {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>OscarTrainer</h1>
+        <p>Domina la duela</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>🔥 Control de Balón (Nivel Bronce)</h2>
+            <ul>
+                <li>Dribbling estático (Mano derecha/izquierda) - 2 min</li>
+                <li>Crossovers por delante - 3 series de 30 seg</li>
+                <li>Entre las piernas (Tijeras) - 3 series de 30 seg</li>
+                <li>Ochos alrededor de las piernas - 1 min</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>⚡ Agilidad y Velocidad</h2>
+            <ul>
+                <li>Suic
+                  
